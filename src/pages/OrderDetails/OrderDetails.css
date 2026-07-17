@@ -1,0 +1,89 @@
+.details-page{
+
+padding:30px;
+
+}
+
+.order-info,
+.customer,
+.items,
+.summary,
+.schedule{
+
+background:white;
+
+padding:25px;
+
+border-radius:15px;
+
+margin-top:25px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.item-row{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:15px 0;
+
+border-bottom:1px solid #eee;
+
+}
+
+.summary div{
+
+display:flex;
+
+justify-content:space-between;
+
+margin:15px 0;
+
+}
+
+.schedule{
+
+display:flex;
+
+justify-content:space-around;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:20px;
+
+margin-top:30px;
+
+flex-wrap:wrap;
+
+}
+
+.buttons button{
+
+padding:15px 25px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.buttons button:hover{
+
+background:#1d4ed8;
+
+}

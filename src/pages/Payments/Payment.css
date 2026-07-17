@@ -1,0 +1,95 @@
+.payment-container{
+
+max-width:700px;
+
+margin:40px auto;
+
+}
+
+.payment-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.payment-card h2{
+
+margin-bottom:20px;
+
+}
+
+.payment-card label{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:15px;
+
+border:1px solid #ddd;
+
+margin-bottom:15px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.payment-card label:hover{
+
+border-color:#2563eb;
+
+}
+
+.total-box{
+
+margin:30px 0;
+
+padding:20px;
+
+background:#eff6ff;
+
+border-radius:10px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.payment-card button{
+
+width:100%;
+
+padding:16px;
+
+background:#2563eb;
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.payment-card button:hover{
+
+background:#1d4ed8;
+
+}

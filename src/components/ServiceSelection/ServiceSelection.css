@@ -1,0 +1,45 @@
+.service-selection{
+margin-top:30px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.service-card{
+background:#fff;
+padding:25px;
+border-radius:15px;
+text-align:center;
+cursor:pointer;
+transition:.3s;
+border:2px solid transparent;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.service-card:hover{
+transform:translateY(-5px);
+}
+
+.service-card.active{
+border-color:#2563eb;
+background:#eff6ff;
+}
+
+.service-icon{
+font-size:42px;
+color:#2563eb;
+margin-bottom:15px;
+}
+
+.service-card h3{
+margin-bottom:10px;
+}
+
+.service-card p{
+color:#64748b;
+font-weight:bold;
+}

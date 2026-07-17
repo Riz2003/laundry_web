@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+.register-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.register-left {
+  flex: 1;
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.register-left h1 {
+  font-size: 46px;
+  margin-bottom: 15px;
+}
+
+.register-left p {
+  text-align: center;
+  margin-bottom: 35px;
+  max-width: 400px;
+}
+
+.register-left img {
+  width: 80%;
+  border-radius: 20px;
+}
+
+.register-right {
+  flex: 1;
+  background: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-card {
+  width: 450px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.1);
+}
+
+.register-card h2 {
+  margin-bottom: 10px;
+}
+
+.register-card p {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 18px;
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  margin-left: 10px;
+}
+
+.icon {
+  color: #2563eb;
+}
+
+.eye {
+  cursor: pointer;
+}
+
+.terms {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.google-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.login-link {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.login-link a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .register-page {
+    flex-direction: column;
+  }
+
+  .register-left {
+    display: none;
+  }
+
+  .register-card {
+    width: 90%;
+    margin: 30px 0;
+  }
+}
